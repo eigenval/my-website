@@ -1,6 +1,6 @@
 ---
 title: "First Muscle Up!"
-date: 2024-02-27
+date: 2025-02-27
 tags: [physical culture]
 topic: Weight Training
 ---
